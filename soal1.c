@@ -51,6 +51,9 @@
         else if(izin == 3 && radiasi == 0 && suhu<380){
         printf("MASUK");
         }
+        else{
+            printf("TOLAK");
+        }
     }
     else{
         printf("TOLAK");
