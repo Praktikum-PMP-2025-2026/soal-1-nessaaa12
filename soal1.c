@@ -45,10 +45,10 @@
         else if(izin == 2 && radiasi<= 2 && 8<jam<18){
         printf("MASUK");
         }
-        else if(izin==2){
+        else if(izin == 2){
         printf("PEMERIKSAAN");
         }
-        else if(izin==3 && radiasi ==0 && suhu<380){
+        else if(izin == 3 && radiasi == 0 && suhu<380){
         printf("MASUK");
         }
     }
